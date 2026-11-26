@@ -2,7 +2,7 @@
 titulo: "Descontracturante"
 tagline: "Libera lo que cargas en la espalda"
 calificacion: 5
-precio: 70
+precio: 90
 duracion: "60 min"
 categorias: ["Terapéutico", "Alivio muscular"]
 idealPara: "Trabajo de oficina y uso prolongado del celular"

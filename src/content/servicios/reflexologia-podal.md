@@ -2,7 +2,7 @@
 titulo: "Reflexología podal"
 tagline: "Todo tu cuerpo empieza en tus pies"
 calificacion: 5
-precio: 30
+precio: 40
 duracion: "30 min"
 categorias: ["Relajación", "Terapéutico"]
 idealPara: "Estar mucho tiempo de pie o buscar relajación profunda"

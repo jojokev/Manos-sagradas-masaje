@@ -2,7 +2,7 @@
 titulo: "Piedras calientes"
 tagline: "El calor que derrite la tensión"
 calificacion: 5
-precio: 90
+precio: 110
 duracion: "75 min"
 categorias: ["Premium", "Relajación profunda"]
 idealPara: "Contracturas fuertes y una experiencia premium"

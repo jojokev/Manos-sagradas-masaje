@@ -2,7 +2,7 @@
 titulo: "Relajante"
 tagline: "Tu pausa sagrada para resetear"
 calificacion: 5
-precio: 60
+precio: 75
 duracion: "60 min"
 categorias: ["Relajación", "Bienestar"]
 idealPara: "Desconectar del día a día"

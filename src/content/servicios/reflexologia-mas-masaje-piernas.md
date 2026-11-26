@@ -2,7 +2,7 @@
 titulo: "Reflexología + Masaje Piernas"
 tagline: "Todo tu cuerpo empieza en tus pies"
 calificacion: 5
-precio: 50
+precio: 65
 duracion: "60 min"
 categorias: ["Relajación", "Terapéutico"]
 idealPara: "Estar mucho tiempo de pie o buscar relajación profunda"
