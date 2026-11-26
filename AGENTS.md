@@ -2,7 +2,7 @@
 
 - El proyecto es una página web para el negocio de masajes "Manos Sagradas Masajes".
 - El proyecto usa Sass (ya instalado) y Swiper.
-- Dirección: Centro Comercial Ima Sumaq 265, primer nivel, oficina 116, Cusco, Perú.
+- Dirección: Calle Maruri, Centro Comercial Ima Sumaq 265, primer piso, oficina 116, Cusco, Perú.
 - Teléfono y WhatsApp: +51 908 340 505.
 - Página de Facebook: https://www.facebook.com/ManosSagradasMasajes/
 - Instagram: https://www.instagram.com/manossagradasmasajes/

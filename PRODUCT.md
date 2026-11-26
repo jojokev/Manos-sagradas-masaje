@@ -20,7 +20,7 @@ Atención personalizada y trato cercano, no la tradición andina. El competidor 
 
 ## Operating Context
 
-- Local físico: Centro Comercial Ima Sumaq 265, primer nivel, oficina 116, Cusco, Perú.
+- Local físico: Calle Maruri, Centro Comercial Ima Sumaq 265, primer piso, oficina 116, Cusco, Perú.
 - Reservas y contacto principal por WhatsApp: +51 908 340 505.
 - Presencia en redes: Facebook (https://www.facebook.com/ManosSagradasMasajes/), Instagram (https://www.instagram.com/manossagradasmasajes/) y TikTok (https://www.tiktok.com/@manossagradasmasajes).
 - La navegación del sitio (Header.astro) ya referencia secciones `#nosotros`, `#servicios`, `#contactanos`, `#galeria` que todavía no existen en `index.astro` — son la construcción pendiente inmediata.
